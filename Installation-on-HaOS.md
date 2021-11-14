@@ -106,3 +106,7 @@ Usually, ezr2mqtt is not visible in the add-on menu. Reload the menu by going to
 # Usage
 
 If everything was correct, the add-on starts. A new device with entities should be available in Home Assistant. Go to Configuration -> Integrations and check the MQTT integration. 
+
+# Debugging
+
+If it doesn't work right away, check the log file of the add-on. You can set `debug` to `true` in `ezr2mqtt.yaml` to get more output. 
