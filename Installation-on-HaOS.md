@@ -6,6 +6,7 @@ The installation on HaOS is relatively simple, but involves the installation of 
   - HaOS is set up and running
   - SSH will be used for the transfer of ezr2mqtt. You can also use SAMBA, but this is not covered by this guide. You need an SFTP client on the local machine to upload the required files. FileZilla is used during this guide.
   - All passwords shown here are **insecure** and should not be used.
+  - Enabling **Advanced Mode** might be necessary (You can do this on your Profile page)
 
 # Installation of necessary add-ons
 
