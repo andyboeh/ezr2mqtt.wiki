@@ -15,6 +15,8 @@ Head over to the add-on store (Supervisor -> Add-on Store) and install the follo
   * File editor
   * Terminal & SSH
 
+[[https://github.com/andyboeh/ezr2mqtt/blob/master/pics/01.png|Add-on store]]
+
 # Configuration of MQTT broker
 
 The first add-on that needs to be configured is the MQTT broker. By default, it is not started and does not contain credentials for ezr2mqtt to connect. So head over to the add-on configuration page of of the Mosquitto broker and add credentials for ezr2mqtt. Add username and password for ezr2mqtt:
@@ -31,9 +33,13 @@ keyfile: privkey.pem
 require_certificate: false
 ```
 
+[[https://github.com/andyboeh/ezr2mqtt/blob/master/pics/03.png|MQTT configuration]]
+
 Click `Save` and restart the broker.
 
 Then, the Mosquitto integration needs to be added to Home Assistant. Head over to Configuration -> Integrations and add the newly discovered MQTT integration.
+
+[[https://github.com/andyboeh/ezr2mqtt/blob/master/pics/02.png|MQTT broker in Home Assistant]]
 
 # Installation of ezr2mqtt
 
@@ -74,6 +80,8 @@ Then, connect to Home Assistant and navigate in the left pane to the downloaded 
 Now, navigate on the right hand side to `/config` and upload:
   - ezr2mqtt.yaml
 
+[[https://github.com/andyboeh/ezr2mqtt/blob/master/pics/05.png|FileZilla upload]]
+
 ## Configuration of ezr2mqtt
 
 For the configuration of ezr2mqtt, we use the File editor add-on. Head over to Supervisor -> File editor -> Open web ui to start the file editor. Look for the file `ezr2mqtt.yaml` and open it. Here, the add-on needs to be configured:
@@ -101,7 +109,9 @@ Adapt the host in the second line to your needs as well as the name and the pref
 
 ## Starting ezr2mqtt
 
-Usually, ezr2mqtt is not visible in the add-on menu. Reload the menu by going to Supervisor -> Add-on store and clicking the three-dot menu button in the top right corner. There, select `Reload` to refresh the available add-ons. A new repository `Local add-on repository` should now pop up and ezr2mqtt should be visible. Install it from there and start it.
+Usually, ezr2mqtt is not visible in the add-on menu. Reload the menu by going to Supervisor -> Add-on store and clicking the three-dot menu button in the top right corner. There, select `Reload` to refresh the available add-ons. A new repository `Local add-ons` should now pop up and ezr2mqtt should be visible. Install it from there and start it.
+
+[[https://github.com/andyboeh/ezr2mqtt/blob/master/pics/04.png|Local add-ons]]
 
 # Usage
 
