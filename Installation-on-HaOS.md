@@ -28,7 +28,8 @@ customize:
   folder: mosquitto
 certfile: fullchain.pem
 keyfile: privkey.pem
-require_certificate: false```
+require_certificate: false
+```
 
 Click `Save` and restart the broker.
 
